@@ -54,6 +54,18 @@ pip install pymupdf openpyxl
 
 Lalu buka Claude Code di folder TA-mu dan ketik `/astronot-nulis` (atau skill lain), atau langsung ngobrol kayak biasa: "cek kutipan Bab 2-ku", "latian sidang yuk".
 
+## 🌍 Bukan cuma Claude Code
+
+| Skill | claude.ai / Claude Desktop | ChatGPT / Gemini (ditempel manual) |
+|---|---|---|
+| latiansidang | ✅ penuh | ✅ penuh |
+| cekkutipan | ✅ unggah naskah + PDF | ⚠️ tanpa stabilo otomatis |
+| nyaripaper | ✅ termasuk log Excel | ⚠️ Excel tergantung fitur Python |
+| nulis | ⚠️ tanpa subagen | ⚠️ sebagai panduan gaya dan telaah |
+| beresinfolder | ❌ butuh folder lokal | ❌ butuh folder lokal |
+
+Cara pasangnya ada di bagian **"Pakai di luar Claude Code"** di README tiap skill.
+
 ## 🪐 Catatan
 
 Semua skill berlisensi MIT: bebas dipakai, diubah, dan dibagikan. Kalau nemu bug atau punya ide, buka *issue* di repo masing-masing ya.
