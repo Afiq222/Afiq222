@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3">
-  <img src="https://img.shields.io/badge/PyMuPDF-PDF-0B1026?style=flat-square" alt="PyMuPDF">
+  <img src="https://img.shields.io/badge/PyMuPDF-PDF-F59E0B?style=flat-square" alt="PyMuPDF">
   <img src="https://img.shields.io/badge/openpyxl-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="openpyxl">
   <img src="https://komarev.com/ghpvc/?username=Afiq222&style=flat-square&color=7B5CFF&label=pengunjung" alt="pengunjung">
 </p>
