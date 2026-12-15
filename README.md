@@ -1,3 +1,21 @@
+<p align="center">
+  <img src="banner.svg" alt="Seri astronot: skill Claude Code buat pejuang skripsi, TA, dan tesis" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://docs.claude.com/en/docs/claude-code"><img src="https://img.shields.io/badge/Claude_Code-skills-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code skills"></a>
+  <img src="https://img.shields.io/badge/Bahasa-Indonesia-E11D48?style=for-the-badge" alt="Bahasa Indonesia">
+  <img src="https://img.shields.io/badge/skill-5-7B5CFF?style=for-the-badge&logo=rocket&logoColor=white" alt="5 skill">
+  <img src="https://img.shields.io/badge/lisensi-MIT-22C55E?style=for-the-badge" alt="Lisensi MIT">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3">
+  <img src="https://img.shields.io/badge/PyMuPDF-PDF-0B1026?style=flat-square" alt="PyMuPDF">
+  <img src="https://img.shields.io/badge/openpyxl-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="openpyxl">
+  <img src="https://komarev.com/ghpvc/?username=Afiq222&style=flat-square&color=7B5CFF&label=pengunjung" alt="pengunjung">
+</p>
+
 # Halo 👋🚀
 
 Selamat datang di **seri astronot**: kumpulan skill [Claude Code](https://docs.claude.com/en/docs/claude-code) buat mahasiswa tingkat akhir yang lagi berjuang sama skripsi, TA, atau tesis. Semuanya lahir dari pengalaman nyata ngerjain proposal TA yang direvisi puluhan kali, terus dirapikan biar bisa dipakai siapa aja.
@@ -8,11 +26,11 @@ Prinsip seri ini sama semua: **naskah tetap punyamu.** Claude bantu nyusun, meri
 
 | Skill | Buat apa | Kapan dipakai |
 |---|---|---|
-| ✍️ [**astronot-nulis**](https://github.com/Afiq222/astronot-nulis) | Nulis dan revisi naskah per versi, ditelaah "pemeriksa kutipan" dan "pembimbing kritis", lengkap dengan aturan gaya akademik dan pemadatan halaman | Sepanjang masa revisi |
-| 🔍 [**astronot-cekkutipan**](https://github.com/Afiq222/astronot-cekkutipan) | Cek tiap kalimat bersitasi terhadap PDF sumbernya, stabilo buktinya di salinan PDF, laporan per klaim | Sebelum kirim ke dosen, sebelum sidang |
-| 🔭 [**astronot-nyaripaper**](https://github.com/Afiq222/astronot-nyaripaper) | Susun *search string*, log pencarian di Excel, kriteria seleksi, alur penyaringan ala PRISMA | Waktu nyusun Bab 2 / tinjauan pustaka |
-| 🎤 [**astronot-latiansidang**](https://github.com/Afiq222/astronot-latiansidang) | Claude jadi dosen penguji: bank soal dari naskahmu, simulasi tanya-jawab, rekap kelemahan | Menjelang seminar proposal / sidang |
-| 🧹 [**astronot-beresinfolder**](https://github.com/Afiq222/astronot-beresinfolder) | Beresin folder TA tanpa ngehapus apa pun: inventaris, cari duplikat, salin ke struktur rapi dengan log | Kapan aja foldermu mulai kacau |
+| ✍️ [**astronot-nulis**](https://github.com/Afiq222/astronot-nulis) <br><img src="https://img.shields.io/github/stars/Afiq222/astronot-nulis?style=social" alt="stars"> | Nulis dan revisi naskah per versi, ditelaah "pemeriksa kutipan" dan "pembimbing kritis", lengkap dengan aturan gaya akademik dan pemadatan halaman | Sepanjang masa revisi |
+| 🔍 [**astronot-cekkutipan**](https://github.com/Afiq222/astronot-cekkutipan) <br><img src="https://img.shields.io/github/stars/Afiq222/astronot-cekkutipan?style=social" alt="stars"> | Cek tiap kalimat bersitasi terhadap PDF sumbernya, stabilo buktinya di salinan PDF, laporan per klaim | Sebelum kirim ke dosen, sebelum sidang |
+| 🔭 [**astronot-nyaripaper**](https://github.com/Afiq222/astronot-nyaripaper) <br><img src="https://img.shields.io/github/stars/Afiq222/astronot-nyaripaper?style=social" alt="stars"> | Susun *search string*, log pencarian di Excel, kriteria seleksi, alur penyaringan ala PRISMA | Waktu nyusun Bab 2 / tinjauan pustaka |
+| 🎤 [**astronot-latiansidang**](https://github.com/Afiq222/astronot-latiansidang) <br><img src="https://img.shields.io/github/stars/Afiq222/astronot-latiansidang?style=social" alt="stars"> | Claude jadi dosen penguji: bank soal dari naskahmu, simulasi tanya-jawab, rekap kelemahan | Menjelang seminar proposal / sidang |
+| 🧹 [**astronot-beresinfolder**](https://github.com/Afiq222/astronot-beresinfolder) <br><img src="https://img.shields.io/github/stars/Afiq222/astronot-beresinfolder?style=social" alt="stars"> | Beresin folder TA tanpa ngehapus apa pun: inventaris, cari duplikat, salin ke struktur rapi dengan log | Kapan aja foldermu mulai kacau |
 
 ## 🧭 Urutan pakai yang enak
 
